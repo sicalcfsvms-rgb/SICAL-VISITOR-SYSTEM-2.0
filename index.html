@@ -584,6 +584,450 @@
       .rules-box h5 { font-size: 0.62rem !important; margin-bottom: 3px !important; }
       .qrcode-container-large img, .qrcode-container-large canvas { width: 120px !important; height: 120px !important; }
     }
+
+    /* =====================================================================
+       AQUA GLASS THEME  (visual layer only - no layout/logic/ID/class changes)
+       Palette: aquamarine #7fffd4 | lagoon #14b8a6 | teal #0d9488
+                deep sea #064e5a | midnight reef #031c23
+       ===================================================================== */
+    :root {
+      --navy: #0b3b47;
+      --vms-primary: #0b5e6b;
+      --vms-secondary: #0d9488;
+      --vms-light: #e6fbf6;
+      --gray-bg: #dff7f1;
+      --text-dark: #0a2f3a;
+      --border-color: rgba(13, 148, 136, 0.28);
+      --card-bg: #effcf9;
+      --table-bg: rgba(255, 255, 255, 0.40);
+      --table-alt: rgba(204, 251, 241, 0.38);
+      --input-bg: rgba(255, 255, 255, 0.62);
+      --header-bg: linear-gradient(120deg, rgba(3, 40, 49, 0.90) 0%, rgba(6, 94, 106, 0.88) 55%, rgba(13, 148, 136, 0.84) 100%);
+      --badge-bg: #ccfbf1;
+      --badge-text: #0f766e;
+      --glass: rgba(255, 255, 255, 0.46);
+      --glass-strong: rgba(255, 255, 255, 0.62);
+      --glass-edge: rgba(255, 255, 255, 0.70);
+      --glass-shadow: 0 10px 30px rgba(6, 78, 89, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+      --aqua: #7fffd4;
+      --aqua-ink: #043c44;
+      --app-tint: linear-gradient(135deg, rgba(223, 250, 243, 0.82), rgba(186, 240, 232, 0.74) 50%, rgba(160, 226, 226, 0.78));
+    }
+
+    [data-theme="dark"] {
+      --navy: #e6fffa;
+      --vms-primary: #5eead4;
+      --vms-secondary: #2dd4bf;
+      --vms-light: #0b3240;
+      --gray-bg: #031c23;
+      --text-dark: #e2f8f4;
+      --border-color: rgba(127, 255, 212, 0.20);
+      --card-bg: #0b2d37;
+      --table-bg: rgba(6, 40, 49, 0.55);
+      --table-alt: rgba(13, 80, 92, 0.30);
+      --input-bg: rgba(6, 40, 49, 0.62);
+      --header-bg: linear-gradient(120deg, rgba(2, 18, 24, 0.94) 0%, rgba(4, 58, 68, 0.92) 60%, rgba(8, 96, 100, 0.88) 100%);
+      --badge-bg: rgba(45, 212, 191, 0.20);
+      --badge-text: #99f6e4;
+      --glass: rgba(6, 44, 54, 0.52);
+      --glass-strong: rgba(6, 44, 54, 0.72);
+      --glass-edge: rgba(127, 255, 212, 0.22);
+      --glass-shadow: 0 10px 34px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(127, 255, 212, 0.14);
+      --app-tint: linear-gradient(135deg, rgba(2, 20, 26, 0.88), rgba(3, 38, 46, 0.84) 55%, rgba(4, 52, 58, 0.86));
+    }
+
+    /* ---------- LOGIN: transparent glass over the CFS photo ---------- */
+    #loginScreen {
+      background: linear-gradient(115deg, rgba(3, 52, 62, 0.22), rgba(13, 148, 136, 0.10) 55%, rgba(3, 40, 49, 0.28)),
+                  url('SICAL_CFS_VMS_2.0_BG.jpg') center/cover no-repeat fixed !important;
+    }
+
+    #loginScreen .login-left-panel {
+      background: linear-gradient(160deg, rgba(8, 84, 94, 0.46) 0%, rgba(13, 120, 124, 0.30) 50%, rgba(3, 40, 49, 0.50) 100%);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      border-right: 1px solid rgba(255, 255, 255, 0.42);
+      box-shadow: 14px 0 48px rgba(2, 30, 38, 0.38), inset -1px 0 0 rgba(127, 255, 212, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    #loginScreen .login-right-panel {
+      background: linear-gradient(to top, rgba(3, 40, 49, 0.55) 0%, rgba(3, 40, 49, 0) 48%) !important;
+    }
+
+    #loginScreen .brand-logo-text .main-title { color: #ff6464; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35); }
+    #loginScreen .brand-logo-text .sub-title,
+    #loginScreen .login-footer { color: rgba(255, 255, 255, 0.92); text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4); }
+
+    #loginScreen .portal-heading h2 { color: #ffffff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35); }
+    #loginScreen .portal-heading p.portal-subtitle { color: var(--aqua); text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35); }
+
+    #loginScreen .vms-info-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-left: 4px solid var(--aqua);
+      border-radius: 14px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 8px 24px rgba(2, 30, 38, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+    #loginScreen .vms-info-box h4,
+    #loginScreen .vms-info-box ul { color: #ffffff; }
+    #loginScreen .vms-info-box ul li i { color: var(--aqua); }
+
+    #loginScreen .input-group label,
+    [data-theme="dark"] #loginScreen .input-group label { color: #ffffff; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4); }
+    #loginScreen .input-group input {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 10px;
+      padding: 11px 14px;
+      box-shadow: inset 0 1px 3px rgba(2, 30, 38, 0.18);
+    }
+    #loginScreen .input-group input::placeholder { color: rgba(255, 255, 255, 0.70); }
+    #loginScreen .input-group input:focus {
+      background: rgba(255, 255, 255, 0.24);
+      border-color: var(--aqua);
+      box-shadow: 0 0 0 3px rgba(127, 255, 212, 0.30), inset 0 1px 3px rgba(2, 30, 38, 0.18);
+    }
+    #loginScreen .input-group input:-webkit-autofill,
+    #loginScreen .input-group input:-webkit-autofill:focus {
+      -webkit-text-fill-color: #ffffff;
+      transition: background-color 9999s ease-in-out 0s;
+      box-shadow: 0 0 0 1000px rgba(20, 90, 100, 0.55) inset;
+    }
+    #loginScreen .password-wrapper i.toggle-password { color: rgba(255, 255, 255, 0.85); }
+    #loginScreen .password-wrapper i.toggle-password:hover { color: var(--aqua); }
+
+    #loginScreen .btn-login {
+      background: linear-gradient(135deg, #7fffd4 0%, #2dd4bf 100%);
+      color: var(--aqua-ink);
+      border-radius: 10px;
+      padding: 12px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      box-shadow: 0 8px 22px rgba(45, 212, 191, 0.40), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    }
+    #loginScreen .btn-login:hover { background: linear-gradient(135deg, #a7ffe6 0%, #5eead4 100%); transform: translateY(-1px); }
+    #loginScreen .btn-login:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; }
+    #loginScreen .error-msg { color: #ffc2c2; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5); }
+
+    #loginScreen .right-panel-content h1 { letter-spacing: 0.2px; }
+
+    /* ---------- APP SHELL: aqua photo wash behind every screen ---------- */
+    #appScreen { isolation: isolate; }
+    #appScreen::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: var(--app-tint), url('SICAL_CFS_VMS_2.0_BG.jpg') center/cover no-repeat;
+      pointer-events: none;
+    }
+
+    header {
+      background: var(--header-bg);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border-bottom: 2px solid var(--aqua);
+      box-shadow: 0 6px 24px rgba(3, 40, 49, 0.30), 0 1px 0 rgba(127, 255, 212, 0.35);
+    }
+    .brand-subtitle { color: #b6fdea; }
+    #activeUserDisplay {
+      background: rgba(127, 255, 212, 0.16) !important;
+      color: #d5fff4 !important;
+      border: 1px solid rgba(127, 255, 212, 0.40);
+    }
+    .theme-toggle-btn { background: rgba(127, 255, 212, 0.16); border-color: rgba(127, 255, 212, 0.50); }
+    .theme-toggle-btn:hover { background: rgba(127, 255, 212, 0.30); }
+
+    .top-navbar {
+      background: var(--glass) !important;
+      backdrop-filter: blur(18px) saturate(150%);
+      -webkit-backdrop-filter: blur(18px) saturate(150%);
+      border-bottom: 1px solid var(--glass-edge);
+      box-shadow: 0 6px 20px rgba(6, 78, 89, 0.12);
+    }
+    .top-menu li button { border-radius: 10px 10px 0 0; color: var(--text-dark); }
+    .top-menu li button:hover { color: #0f766e; background: rgba(127, 255, 212, 0.28); }
+    .top-menu li button.active {
+      color: #043c44;
+      background: linear-gradient(to bottom, rgba(127, 255, 212, 0.18), rgba(127, 255, 212, 0.50));
+      border-bottom: 3px solid #14b8a6;
+    }
+    [data-theme="dark"] .top-menu li button:hover { color: var(--aqua); background: rgba(127, 255, 212, 0.12); }
+    [data-theme="dark"] .top-menu li button.active {
+      color: var(--aqua);
+      background: linear-gradient(to bottom, rgba(127, 255, 212, 0.05), rgba(127, 255, 212, 0.20));
+      border-bottom: 3px solid var(--aqua);
+    }
+    .top-menu li button:focus-visible { outline: 2px solid #14b8a6; outline-offset: -2px; }
+
+    /* ---------- Glass surfaces ---------- */
+    .stat-card, .card, .dash-filter-bar, .quick-actions-bar, .quick-search-box, .alert-banner, .overstay-card {
+      background: var(--glass);
+      backdrop-filter: blur(16px) saturate(150%);
+      -webkit-backdrop-filter: blur(16px) saturate(150%);
+      border: 1px solid var(--glass-edge);
+      box-shadow: var(--glass-shadow);
+      border-radius: 14px;
+    }
+    .stat-card, .card { border-left: 4px solid var(--vms-secondary); }
+    .stat-card:hover, .card:hover { box-shadow: 0 14px 34px rgba(6, 78, 89, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.8); }
+    .dash-filter-bar, .quick-actions-bar, .quick-search-box { border-radius: 12px; }
+    .alert-banner { border-left: 4px solid #dc2626; }
+    .overstay-card { border-left: 4px solid #dc2626; border-radius: 10px; }
+    .webcam-container { background: rgba(255, 255, 255, 0.25); border: 1px dashed rgba(13, 148, 136, 0.55); border-radius: 10px; }
+    [data-theme="dark"] .webcam-container { background: rgba(6, 44, 54, 0.45); border-color: rgba(127, 255, 212, 0.35); }
+
+    .stat-card h4 { color: #3b6f78; }
+    [data-theme="dark"] .stat-card h4 { color: #8bd9cb; }
+
+    /* ---------- Form controls ---------- */
+    #appScreen input[type="text"], #appScreen input[type="password"], #appScreen input[type="date"],
+    #appScreen input[type="tel"], #appScreen input[type="number"], #appScreen input:not([type]),
+    #appScreen select, #appScreen textarea {
+      background: var(--input-bg);
+      color: var(--text-dark);
+      border: 1px solid rgba(13, 148, 136, 0.40);
+      border-radius: 8px;
+      box-shadow: inset 0 1px 2px rgba(6, 78, 89, 0.08);
+    }
+    #appScreen input:focus, #appScreen select:focus, #appScreen textarea:focus {
+      outline: none;
+      border-color: #14b8a6;
+      background: var(--glass-strong);
+      box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.28);
+    }
+    [data-theme="dark"] #appScreen input:focus, [data-theme="dark"] #appScreen select:focus { border-color: var(--aqua); box-shadow: 0 0 0 3px rgba(127, 255, 212, 0.22); }
+    #appScreen select option { background: #effcf9; color: #0a2f3a; }
+    [data-theme="dark"] #appScreen select option { background: #0b2d37; color: #e2f8f4; }
+    #appScreen input::placeholder, #appScreen textarea::placeholder { color: rgba(10, 47, 58, 0.50); }
+    [data-theme="dark"] #appScreen input::placeholder { color: rgba(226, 248, 244, 0.45); }
+    #appScreen input[type="checkbox"], #appScreen input[type="radio"] { accent-color: #0d9488; }
+
+    /* ---------- Buttons ---------- */
+    .btn-action, .btn-cam {
+      background: linear-gradient(135deg, #14b8a6 0%, #0d9488 55%, #0e7490 100%);
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(13, 148, 136, 0.30);
+      transition: filter 0.15s ease, transform 0.15s ease;
+    }
+    .btn-action:hover, .btn-cam:hover { background: linear-gradient(135deg, #2dd4bf 0%, #14b8a6 55%, #0d9488 100%); filter: brightness(1.04); }
+    .btn-action:focus-visible, .btn-cam:focus-visible { outline: 2px solid #043c44; outline-offset: 2px; }
+    .btn-success { background: linear-gradient(135deg, #34d399 0%, #10b981 60%, #059669 100%); }
+    .btn-success:hover { background: linear-gradient(135deg, #6ee7b7 0%, #34d399 60%, #10b981 100%); }
+    .btn-purple { background: linear-gradient(135deg, #22a6c4 0%, #0e7490 100%); }
+    .btn-purple:hover { background: linear-gradient(135deg, #38bdf8 0%, #0e7490 100%); }
+    .btn-reset, .btn-out { border-radius: 6px; }
+
+    /* ---------- Tables ---------- */
+    .table-responsive-wrapper {
+      border: 1px solid var(--glass-edge);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.22);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    }
+    [data-theme="dark"] .table-responsive-wrapper { background: rgba(3, 28, 35, 0.35); }
+    table { background: var(--table-bg); }
+    th, td { border-color: rgba(13, 148, 136, 0.20); }
+    th {
+      background: #c9f4ea;
+      color: #064e5a;
+      border-bottom: 2px solid #14b8a6;
+    }
+    [data-theme="dark"] th { background: #08323c; color: var(--aqua); border-bottom: 2px solid rgba(127, 255, 212, 0.55); }
+    [data-theme="dark"] th, [data-theme="dark"] td { border-color: rgba(127, 255, 212, 0.14); }
+    tbody tr:hover { background: rgba(127, 255, 212, 0.26); }
+    [data-theme="dark"] tbody tr:hover { background: rgba(45, 212, 191, 0.14); }
+    .table-responsive-wrapper table td span { border-color: rgba(13, 148, 136, 0.35); border-radius: 6px; }
+
+    /* ---------- Misc polish ---------- */
+    .progress-bar-bg { background: rgba(13, 148, 136, 0.20); }
+    [data-theme="dark"] .progress-bar-bg { background: rgba(127, 255, 212, 0.14); }
+
+    html, body, .table-responsive-wrapper, .chart-legend, .overstay-box-grid { scrollbar-width: thin; scrollbar-color: rgba(13, 148, 136, 0.55) transparent; }
+    ::-webkit-scrollbar { width: 9px; height: 9px; }
+    ::-webkit-scrollbar-thumb { background: rgba(13, 148, 136, 0.50); border-radius: 8px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(13, 148, 136, 0.75); }
+    ::-webkit-scrollbar-track { background: transparent; }
+
+    /* Browsers without backdrop-filter get a solid fallback so text stays readable */
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      .stat-card, .card, .dash-filter-bar, .quick-actions-bar, .quick-search-box, .alert-banner, .overstay-card, .top-navbar { background: var(--glass-strong) !important; }
+      #loginScreen .login-left-panel { background: rgba(3, 52, 62, 0.72); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; animation: none !important; }
+    }
+
+    /* Printing: glass effects off so the gate pass prints exactly as before */
+    @media print {
+      * { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+      #appScreen::before { display: none !important; }
+    }
+
+    /* =====================================================================
+       PHASE 2: WHITE SKIN + FUTURISTIC DASHBOARD (visual layer only)
+       White skin = html[data-skin="white"]; Aqua stays the default.
+       ===================================================================== */
+
+    /* ---- Skin switch buttons (added by the theme script) ---- */
+    .skin-fab {
+      position: absolute; top: 18px; right: 22px; z-index: 5;
+      width: 40px; height: 40px; border-radius: 50%; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      color: #ffffff; font-size: 1rem;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 6px 18px rgba(2, 30, 38, 0.30);
+    }
+    .skin-fab:hover { background: rgba(255, 255, 255, 0.32); }
+    #loginScreen { position: relative; }
+
+    /* ---- White skin (light mode only) ---- */
+    html[data-skin="white"]:not([data-theme="dark"]) {
+      --navy: #0c3440;
+      --vms-secondary: #0d9488;
+      --gray-bg: #f6fbfb;
+      --text-dark: #12323b;
+      --border-color: rgba(13, 148, 136, 0.20);
+      --card-bg: #ffffff;
+      --table-bg: rgba(255, 255, 255, 0.72);
+      --table-alt: rgba(236, 250, 247, 0.72);
+      --input-bg: rgba(255, 255, 255, 0.92);
+      --header-bg: linear-gradient(120deg, rgba(255, 255, 255, 0.90) 0%, rgba(240, 252, 249, 0.84) 100%);
+      --glass: rgba(255, 255, 255, 0.74);
+      --glass-strong: rgba(255, 255, 255, 0.92);
+      --glass-edge: rgba(255, 255, 255, 0.96);
+      --glass-shadow: 0 10px 30px rgba(12, 52, 64, 0.10), inset 0 1px 0 #ffffff;
+      --app-tint: linear-gradient(135deg, rgba(255, 255, 255, 0.93), rgba(244, 251, 251, 0.90) 55%, rgba(232, 247, 246, 0.92));
+    }
+    html[data-skin="white"]:not([data-theme="dark"]) header { border-bottom: 2px solid #5eead4; box-shadow: 0 6px 24px rgba(12, 52, 64, 0.10); }
+    html[data-skin="white"]:not([data-theme="dark"]) .brand-title { color: #0c3440; }
+    html[data-skin="white"]:not([data-theme="dark"]) .brand-subtitle { color: #0d7f78; }
+    html[data-skin="white"]:not([data-theme="dark"]) #activeUserDisplay { background: rgba(13, 148, 136, 0.10) !important; color: #0c5e66 !important; border-color: rgba(13, 148, 136, 0.35); }
+    html[data-skin="white"]:not([data-theme="dark"]) .theme-toggle-btn { background: rgba(13, 148, 136, 0.10); border-color: rgba(13, 148, 136, 0.40); color: #0c5e66; }
+    html[data-skin="white"]:not([data-theme="dark"]) .theme-toggle-btn:hover { background: rgba(13, 148, 136, 0.22); }
+    html[data-skin="white"]:not([data-theme="dark"]) th { background: #e4f6f2; }
+    html[data-skin="white"]:not([data-theme="dark"]) .stat-card h4 { color: #4b7b83; }
+
+    /* White login: frosted white glass over the photo */
+    html[data-skin="white"] .skin-fab#skinFabLogin { color: #0c3440; background: rgba(255, 255, 255, 0.55); border-color: rgba(255, 255, 255, 0.9); }
+    html[data-skin="white"] #loginScreen .login-left-panel {
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.70) 0%, rgba(240, 252, 250, 0.56) 55%, rgba(255, 255, 255, 0.66) 100%);
+      border-right: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 14px 0 48px rgba(12, 52, 64, 0.20), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    }
+    html[data-skin="white"] #loginScreen .brand-logo-text .main-title { color: #dc2626; text-shadow: none; }
+    html[data-skin="white"] #loginScreen .brand-logo-text .sub-title,
+    html[data-skin="white"] #loginScreen .login-footer { color: #12323b; text-shadow: none; }
+    html[data-skin="white"] #loginScreen .portal-heading h2 { color: #0c3440; text-shadow: none; }
+    html[data-skin="white"] #loginScreen .portal-heading p.portal-subtitle { color: #0b7a73; text-shadow: none; }
+    html[data-skin="white"] #loginScreen .vms-info-box { background: rgba(255, 255, 255, 0.62); border-color: rgba(255, 255, 255, 0.95); border-left-color: #14b8a6; box-shadow: 0 8px 24px rgba(12, 52, 64, 0.10), inset 0 1px 0 #ffffff; }
+    html[data-skin="white"] #loginScreen .vms-info-box h4,
+    html[data-skin="white"] #loginScreen .vms-info-box ul { color: #12323b; }
+    html[data-skin="white"] #loginScreen .vms-info-box ul li i { color: #0d9488; }
+    html[data-skin="white"] #loginScreen .input-group label { color: #0c3440; text-shadow: none; }
+    html[data-skin="white"] #loginScreen .input-group input { background: rgba(255, 255, 255, 0.78); color: #0c3440; border-color: rgba(13, 148, 136, 0.45); box-shadow: inset 0 1px 3px rgba(12, 52, 64, 0.08); }
+    html[data-skin="white"] #loginScreen .input-group input::placeholder { color: rgba(12, 52, 64, 0.55); }
+    html[data-skin="white"] #loginScreen .input-group input:focus { background: #ffffff; border-color: #14b8a6; box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.28); }
+    html[data-skin="white"] #loginScreen .input-group input:-webkit-autofill,
+    html[data-skin="white"] #loginScreen .input-group input:-webkit-autofill:focus { -webkit-text-fill-color: #0c3440; box-shadow: 0 0 0 1000px #f0fdfa inset; }
+    html[data-skin="white"] #loginScreen .password-wrapper i.toggle-password { color: #0c5e66; }
+    html[data-skin="white"] #loginScreen .error-msg { color: #b91c1c; text-shadow: none; }
+
+    /* ---- Futuristic HUD: grid backdrop, brackets, glowing numerals ---- */
+    #appScreen::after {
+      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background-image:
+        linear-gradient(rgba(20, 184, 166, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(20, 184, 166, 0.07) 1px, transparent 1px);
+      background-size: 44px 44px;
+      -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.25) 100%);
+      mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.25) 100%);
+    }
+    [data-theme="dark"] #appScreen::after {
+      background-image:
+        linear-gradient(rgba(127, 255, 212, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(127, 255, 212, 0.07) 1px, transparent 1px);
+    }
+
+    .stats-grid .stat-card { position: relative; background: var(--glass) !important; padding: 12px 16px 14px; }
+    .stats-grid .stat-card::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px;
+      background: linear-gradient(90deg, var(--aqua), rgba(127, 255, 212, 0));
+    }
+    .stat-card .stat-val { font-size: 2rem; letter-spacing: -0.5px; font-variant-numeric: tabular-nums; }
+    [data-theme="dark"] .stat-card .stat-val { text-shadow: 0 0 18px rgba(127, 255, 212, 0.45); }
+    [data-theme="dark"] #statInside { text-shadow: 0 0 18px rgba(248, 113, 113, 0.55); }
+
+    .donut-chart { box-shadow: 0 0 0 7px rgba(20, 184, 166, 0.10), 0 0 28px rgba(20, 184, 166, 0.30); }
+    .donut-chart-center { box-shadow: inset 0 0 12px rgba(20, 184, 166, 0.18); }
+    html[data-skin="white"]:not([data-theme="dark"]) .donut-chart-center { background: #ffffff; }
+
+    /* ---- Live analytics deck ---- */
+    #aqDeck { margin-bottom: 10px; }
+    .aq-strip { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .aq-chip {
+      display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px;
+      background: var(--glass); border: 1px solid var(--glass-edge); box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      font-size: 0.72rem; font-weight: 700; color: var(--text-dark);
+    }
+    .aq-chip b { font-size: 0.86rem; font-variant-numeric: tabular-nums; color: var(--navy); }
+    .aq-chip .aq-up { color: #059669; } .aq-chip .aq-down { color: #dc2626; } .aq-chip .aq-flat { color: #64748b; }
+    .aq-chip i { color: #14b8a6; }
+
+    .aq-deck { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; }
+    .aq-card {
+      position: relative; padding: 12px 14px 10px; min-height: 250px;
+      background: var(--glass); border: 1px solid var(--glass-edge); border-radius: 14px;
+      box-shadow: var(--glass-shadow);
+      backdrop-filter: blur(16px) saturate(150%); -webkit-backdrop-filter: blur(16px) saturate(150%);
+      color: var(--text-dark); overflow: hidden;
+    }
+    .aq-card::before, .aq-card::after { content: ""; position: absolute; width: 16px; height: 16px; pointer-events: none; border: 2px solid #14b8a6; opacity: 0.85; }
+    .aq-card::before { top: 6px; left: 6px; border-right: 0; border-bottom: 0; border-top-left-radius: 6px; }
+    .aq-card::after { bottom: 6px; right: 6px; border-left: 0; border-top: 0; border-bottom-right-radius: 6px; }
+    [data-theme="dark"] .aq-card::before, [data-theme="dark"] .aq-card::after { border-color: var(--aqua); }
+    .aq-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.10em; text-transform: uppercase; color: var(--navy); margin: 2px 6px 8px 14px; }
+    .aq-title small { font-size: 0.62rem; letter-spacing: 0.02em; text-transform: none; font-weight: 700; color: #4b7b83; }
+    [data-theme="dark"] .aq-title small { color: #8bd9cb; }
+    .aq-svg { width: 100%; height: auto; display: block; overflow: visible; }
+    .aq-svg text { fill: var(--text-dark); font-family: 'Segoe UI', Arial, sans-serif; }
+    .aq-svg .aq-dim { fill: #5b8790; }
+    [data-theme="dark"] .aq-svg .aq-dim { fill: #8bd9cb; }
+    .aq-svg .aq-grid { stroke: rgba(13, 148, 136, 0.18); stroke-width: 1; stroke-dasharray: 3 4; }
+    [data-theme="dark"] .aq-svg .aq-grid { stroke: rgba(127, 255, 212, 0.16); }
+    .aq-ring-track { fill: none; stroke: rgba(13, 148, 136, 0.16); }
+    [data-theme="dark"] .aq-ring-track { stroke: rgba(127, 255, 212, 0.12); }
+    .aq-ring { fill: none; stroke-linecap: round; transition: stroke-dasharray 0.9s cubic-bezier(.2, .7, .2, 1); }
+    .aq-bar { transition: height 0.7s cubic-bezier(.2, .7, .2, 1), y 0.7s cubic-bezier(.2, .7, .2, 1); }
+
+    .aq-rings-wrap { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .aq-rings-wrap .aq-svg { width: 168px; flex-shrink: 0; }
+    .aq-legend { list-style: none; font-size: 0.74rem; display: flex; flex-direction: column; gap: 9px; min-width: 130px; }
+    .aq-legend li { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+    .aq-legend .aq-dot { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; }
+    .aq-legend b { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--navy); }
+
+    .aq-cat-row { display: grid; grid-template-columns: 112px 1fr 64px; align-items: center; gap: 8px; margin: 0 4px 9px 10px; font-size: 0.72rem; font-weight: 700; }
+    .aq-cat-track { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: rgba(13, 148, 136, 0.13); }
+    [data-theme="dark"] .aq-cat-track { background: rgba(127, 255, 212, 0.10); }
+    .aq-cat-seg { height: 100%; width: 0; transition: width 0.8s cubic-bezier(.2, .7, .2, 1); }
+    .aq-seg-out { background: linear-gradient(90deg, #7fffd4, #10b981); }
+    .aq-seg-in { background: linear-gradient(90deg, #fb7185, #ef4444); }
+    .aq-cat-num { text-align: right; font-variant-numeric: tabular-nums; color: var(--navy); }
+    .aq-key { display: flex; gap: 12px; margin: 2px 6px 8px 14px; font-size: 0.64rem; font-weight: 700; color: #4b7b83; }
+    [data-theme="dark"] .aq-key { color: #8bd9cb; }
+    .aq-key span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+    .aq-key .k-out::before { background: #10b981; } .aq-key .k-in::before { background: #ef4444; }
+    .aq-empty { padding: 56px 10px; text-align: center; font-size: 0.74rem; color: #5b8790; }
+
+    @media print { #appScreen::after, #aqDeck, .skin-fab { display: none !important; } }
   </style>
 </head>
 <body>
@@ -712,6 +1156,29 @@
           <div class="stat-card" style="border-left-color: #dc2626; background: var(--card-bg);">
             <h4 style="color: #dc2626;"><span class="live-dot"></span> Currently Inside Premises</h4>
             <div class="stat-val" id="statInside" style="color: #dc2626;">...</div>
+          </div>
+        </div>
+
+        <div id="aqDeck" aria-label="Live analytics">
+          <div class="aq-strip" id="aqStrip"></div>
+          <div class="aq-deck">
+            <section class="aq-card" aria-label="Gate flow">
+              <div class="aq-title"><span><i class="fa-solid fa-circle-notch"></i> Gate Flow</span><small>In / Out / Inside</small></div>
+              <div id="aqRings"><div class="aq-empty">Waiting for data...</div></div>
+            </section>
+            <section class="aq-card" aria-label="Seven day traffic">
+              <div class="aq-title"><span><i class="fa-solid fa-wave-square"></i> 7-Day Traffic</span><small>Check-ins per day</small></div>
+              <div id="aqTrend"><div class="aq-empty">Waiting for data...</div></div>
+            </section>
+            <section class="aq-card" aria-label="Peak entry hours">
+              <div class="aq-title"><span><i class="fa-solid fa-clock"></i> Peak Entry Hours</span><small id="aqPeakNote"></small></div>
+              <div id="aqHours"><div class="aq-empty">Waiting for data...</div></div>
+            </section>
+            <section class="aq-card" aria-label="Category mix">
+              <div class="aq-title"><span><i class="fa-solid fa-layer-group"></i> Category Mix</span><small>Checked out vs inside</small></div>
+              <div class="aq-key"><span class="k-out">Checked out</span><span class="k-in">Still inside</span></div>
+              <div id="aqCats"><div class="aq-empty">Waiting for data...</div></div>
+            </section>
           </div>
         </div>
 
@@ -3034,6 +3501,185 @@
       document.body.removeChild(link);
       setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
     }
+  </script>
+
+  <!-- Theme + analytics add-on: read-only, does not change data, API calls or existing functions' results -->
+  <script>
+  (function () {
+    'use strict';
+
+    /* ---------- Skin switch: Aqua (default) / White ---------- */
+    var KEY = 'vmsSkin';
+    function getSkin() { try { return localStorage.getItem(KEY) === 'white' ? 'white' : 'aqua'; } catch (e) { return 'aqua'; } }
+    function setSkin(s) { try { localStorage.setItem(KEY, s); } catch (e) {} applySkin(s); }
+    function applySkin(s) {
+      document.documentElement.setAttribute('data-skin', s);
+      var t = s === 'white' ? 'Switch to Aqua style' : 'Switch to White style';
+      ['skinToggleBtn', 'skinFabLogin'].forEach(function (id) { var b = document.getElementById(id); if (b) { b.title = t; b.setAttribute('aria-label', t); } });
+    }
+    function makeBtn(id, cls) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.id = id; b.className = cls;
+      b.innerHTML = '<i class="fa-solid fa-droplet"></i>';
+      b.addEventListener('click', function () { setSkin(getSkin() === 'white' ? 'aqua' : 'white'); });
+      return b;
+    }
+    applySkin(getSkin());
+    var themeBtn = document.getElementById('themeToggleBtn');
+    if (themeBtn && themeBtn.parentNode) themeBtn.parentNode.insertBefore(makeBtn('skinToggleBtn', 'theme-toggle-btn'), themeBtn);
+    var login = document.getElementById('loginScreen');
+    if (login) login.appendChild(makeBtn('skinFabLogin', 'skin-fab'));
+    applySkin(getSkin());
+
+    /* ---------- Charts ---------- */
+    function $(id) { return document.getElementById(id); }
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function isOut(l) { return !!(l.timeOut && l.timeOut !== '_______' && l.timeOut !== '--:--' && l.timeOut !== '--'); }
+    function hourOf(t) {
+      var m = /(\d{1,2}):(\d{2})\s*([AaPp][Mm])?/.exec(t || ''); if (!m) return null;
+      var h = +m[1], ap = m[3] && m[3].toUpperCase();
+      if (ap === 'PM' && h < 12) h += 12; if (ap === 'AM' && h === 12) h = 0;
+      return h > 23 ? null : h;
+    }
+    function fmtHour(h) { var ap = h >= 12 ? 'PM' : 'AM', x = h % 12 === 0 ? 12 : h % 12; return x + ' ' + ap; }
+    function num(n) { return Number(n).toLocaleString('en-IN'); }
+
+    function drawRings(total, out, inside) {
+      var R = [76, 60, 44], P = [total ? 1 : 0, total ? out / total : 0, total ? inside / total : 0];
+      var G = ['url(#aqG1)', 'url(#aqG2)', 'url(#aqG3)'], rings = '';
+      R.forEach(function (r, i) {
+        var c = 2 * Math.PI * r;
+        rings += '<circle class="aq-ring-track" cx="100" cy="100" r="' + r + '" stroke-width="9"/>' +
+          '<circle class="aq-ring" cx="100" cy="100" r="' + r + '" stroke-width="9" stroke="' + G[i] + '" filter="url(#aqGlow)" ' +
+          'transform="rotate(-90 100 100)" stroke-dasharray="0 ' + c + '" data-d="' + (c * P[i]).toFixed(1) + ' ' + c.toFixed(1) + '"/>';
+      });
+      var pOut = total ? Math.round(out / total * 100) : 0, pIn = total ? Math.round(inside / total * 100) : 0;
+      $('aqRings').innerHTML =
+        '<div class="aq-rings-wrap"><svg class="aq-svg" viewBox="0 0 200 200" role="img" aria-label="Gate flow rings">' +
+        '<defs><linearGradient id="aqG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0284c7"/></linearGradient>' +
+        '<linearGradient id="aqG2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fffd4"/><stop offset="1" stop-color="#10b981"/></linearGradient>' +
+        '<linearGradient id="aqG3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb7185"/><stop offset="1" stop-color="#ef4444"/></linearGradient>' +
+        '<filter id="aqGlow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>' +
+        rings +
+        '<text x="100" y="104" text-anchor="middle" font-size="26" font-weight="800">' + num(inside) + '</text>' +
+        '<text x="100" y="120" text-anchor="middle" font-size="9" font-weight="700" class="aq-dim">INSIDE NOW</text></svg>' +
+        '<ul class="aq-legend">' +
+        '<li><span class="aq-dot" style="background:#0ea5e9"></span>Total in<b>' + num(total) + '</b></li>' +
+        '<li><span class="aq-dot" style="background:#10b981"></span>Checked out<b>' + pOut + '%</b></li>' +
+        '<li><span class="aq-dot" style="background:#ef4444"></span>Inside<b>' + pIn + '%</b></li></ul></div>';
+      requestAnimationFrame(function () { requestAnimationFrame(function () {
+        var els = $('aqRings').querySelectorAll('.aq-ring'); for (var i = 0; i < els.length; i++) els[i].setAttribute('stroke-dasharray', els[i].getAttribute('data-d'));
+      }); });
+    }
+
+    function drawTrend(days) {
+      var W = 400, H = 176, L = 14, Rr = 14, T = 26, B = 30, n = days.length;
+      var max = Math.max.apply(null, days.map(function (d) { return d.c; })); if (max < 1) max = 1; max *= 1.18;
+      var px = days.map(function (d, i) { return L + (W - L - Rr) * i / (n - 1); });
+      var py = days.map(function (d) { return T + (H - T - B) * (1 - d.c / max); });
+      var line = 'M' + px[0] + ',' + py[0];
+      for (var i = 1; i < n; i++) { var cx = (px[i - 1] + px[i]) / 2; line += ' C' + cx + ',' + py[i - 1] + ' ' + cx + ',' + py[i] + ' ' + px[i] + ',' + py[i]; }
+      var area = line + ' L' + px[n - 1] + ',' + (H - B) + ' L' + px[0] + ',' + (H - B) + ' Z';
+      var grid = '', pts = '', lbl = '';
+      [0.25, 0.5, 0.75, 1].forEach(function (f) { var y = T + (H - T - B) * (1 - f / 1.18 * 1.18 / 1.18); grid += '<line class="aq-grid" x1="' + L + '" x2="' + (W - Rr) + '" y1="' + (T + (H - T - B) * (1 - f)) + '" y2="' + (T + (H - T - B) * (1 - f)) + '"/>'; });
+      days.forEach(function (d, i) {
+        var last = i === n - 1;
+        if (last) pts += '<circle cx="' + px[i] + '" cy="' + py[i] + '" r="9" fill="none" stroke="#7fffd4" stroke-width="1.5" opacity="0.7"/>';
+        pts += '<circle cx="' + px[i] + '" cy="' + py[i] + '" r="' + (last ? 4.5 : 3.2) + '" fill="' + (last ? '#7fffd4' : '#ffffff') + '" stroke="#0d9488" stroke-width="2"/>' +
+          '<text x="' + px[i] + '" y="' + (py[i] - 10) + '" text-anchor="middle" font-size="9.5" font-weight="800">' + num(d.c) + '</text>';
+        lbl += '<text x="' + px[i] + '" y="' + (H - 12) + '" text-anchor="middle" font-size="9" class="aq-dim">' + esc(d.l) + '</text>';
+      });
+      $('aqTrend').innerHTML = '<svg class="aq-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Seven day traffic">' +
+        '<defs><linearGradient id="aqArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.50"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></linearGradient>' +
+        '<linearGradient id="aqLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>' +
+        '<filter id="aqGlow2" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>' +
+        grid + '<path d="' + area + '" fill="url(#aqArea)"/><path d="' + line + '" fill="none" stroke="url(#aqLine)" stroke-width="3" stroke-linecap="round" filter="url(#aqGlow2)"/>' + pts + lbl + '</svg>';
+    }
+
+    function drawHours(counts) {
+      var W = 400, H = 176, L = 8, T = 22, B = 26, bw = (W - L * 2) / 24;
+      var max = Math.max.apply(null, counts), peak = counts.indexOf(max); if (max < 1) max = 1;
+      var bars = '', lbl = '', ph = H - T - B;
+      counts.forEach(function (c, h) {
+        var bh = c / max * ph, x = L + h * bw + 2, w = bw - 4, y = T + ph - bh, isPeak = h === peak && c > 0;
+        bars += '<rect class="aq-bar" x="' + x.toFixed(1) + '" y="' + (T + ph) + '" width="' + w.toFixed(1) + '" height="0" rx="3" ' +
+          'fill="' + (isPeak ? 'url(#aqPeak)' : 'url(#aqBar)') + '"' + (isPeak ? ' filter="url(#aqGlow3)"' : '') + ' data-y="' + y.toFixed(1) + '" data-h="' + bh.toFixed(1) + '"><title>' + fmtHour(h) + ': ' + num(c) + '</title></rect>';
+        if (h % 3 === 0) lbl += '<text x="' + (x + w / 2).toFixed(1) + '" y="' + (H - 9) + '" text-anchor="middle" font-size="8.5" class="aq-dim">' + (h === 0 ? '12a' : h < 12 ? h + 'a' : h === 12 ? '12p' : (h - 12) + 'p') + '</text>';
+        if (isPeak) lbl += '<text x="' + (x + w / 2).toFixed(1) + '" y="' + (y - 6).toFixed(1) + '" text-anchor="middle" font-size="9.5" font-weight="800">' + num(c) + '</text>';
+      });
+      $('aqHours').innerHTML = '<svg class="aq-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Check-ins by hour of day">' +
+        '<defs><linearGradient id="aqBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0e7490" stop-opacity="0.75"/></linearGradient>' +
+        '<linearGradient id="aqPeak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fffd4"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>' +
+        '<filter id="aqGlow3" x="-40%" y="-20%" width="180%" height="140%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>' +
+        '<line class="aq-grid" x1="' + L + '" x2="' + (W - L) + '" y1="' + (T + ph) + '" y2="' + (T + ph) + '"/>' + bars + lbl + '</svg>';
+      $('aqPeakNote').textContent = counts[peak] > 0 ? 'Busiest: ' + fmtHour(peak) : '';
+      requestAnimationFrame(function () { requestAnimationFrame(function () {
+        var rs = $('aqHours').querySelectorAll('.aq-bar'); for (var i = 0; i < rs.length; i++) { rs[i].setAttribute('y', rs[i].getAttribute('data-y')); rs[i].setAttribute('height', rs[i].getAttribute('data-h')); }
+      }); });
+      return peak;
+    }
+
+    function drawCats(cats) {
+      var rows = Object.keys(cats).map(function (k) { return { k: k, o: cats[k].o, i: cats[k].i, t: cats[k].o + cats[k].i }; })
+        .filter(function (r) { return r.t > 0; }).sort(function (a, b) { return b.t - a.t; }).slice(0, 7);
+      if (!rows.length) { $('aqCats').innerHTML = '<div class="aq-empty">No visitors in this period.</div>'; return; }
+      var max = rows[0].t, html = '';
+      rows.forEach(function (r) {
+        html += '<div class="aq-cat-row"><span>' + esc(r.k) + '</span><div class="aq-cat-track" title="' + num(r.o) + ' out, ' + num(r.i) + ' inside">' +
+          '<div class="aq-cat-seg aq-seg-out" data-w="' + (r.o / max * 100).toFixed(1) + '"></div><div class="aq-cat-seg aq-seg-in" data-w="' + (r.i / max * 100).toFixed(1) + '"></div></div>' +
+          '<span class="aq-cat-num">' + num(r.t) + '</span></div>';
+      });
+      $('aqCats').innerHTML = html;
+      requestAnimationFrame(function () { requestAnimationFrame(function () {
+        var s = $('aqCats').querySelectorAll('.aq-cat-seg'); for (var i = 0; i < s.length; i++) s[i].style.width = s[i].getAttribute('data-w') + '%';
+      }); });
+    }
+
+    function drawStrip(today, yest, inside, total, peakH, peakC) {
+      var d = yest > 0 ? Math.round((today - yest) / yest * 100) : null, cls = d === null || d === 0 ? 'aq-flat' : d > 0 ? 'aq-up' : 'aq-down';
+      var arrow = d === null || d === 0 ? 'fa-minus' : d > 0 ? 'fa-arrow-trend-up' : 'fa-arrow-trend-down';
+      $('aqStrip').innerHTML =
+        '<div class="aq-chip"><i class="fa-solid fa-calendar-day"></i>Today vs yesterday <b class="' + cls + '"><i class="fa-solid ' + arrow + '"></i> ' + (d === null ? 'n/a' : (d > 0 ? '+' : '') + d + '%') + '</b></div>' +
+        '<div class="aq-chip"><i class="fa-solid fa-building-shield"></i>On site now <b>' + num(inside) + '</b></div>' +
+        (peakC > 0 ? '<div class="aq-chip"><i class="fa-solid fa-bolt"></i>Busiest hour <b>' + fmtHour(peakH) + '</b></div>' : '');
+    }
+
+    function render(logs) {
+      logs = logs || [];
+      var total = logs.length, out = 0, hours = [], cats = {}, byDay = {}, h, i;
+      for (i = 0; i < 24; i++) hours.push(0);
+      logs.forEach(function (l) {
+        var o = isOut(l); if (o) out++;
+        var c = l.category || 'Others'; if (!cats[c]) cats[c] = { o: 0, i: 0 }; if (o) cats[c].o++; else cats[c].i++;
+        h = hourOf(l.timeIn); if (h !== null) hours[h]++;
+        if (typeof parseToCleanDateObj === 'function') {
+          var d = parseToCleanDateObj(l.date);
+          if (d) { var k = d.getFullYear() + '-' + d.getMonth() + '-' + d.getDate(); byDay[k] = (byDay[k] || 0) + 1; }
+        }
+      });
+      var days = [], now = new Date();
+      for (i = 6; i >= 0; i--) {
+        var dt = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+        days.push({ l: dt.toLocaleDateString('en-GB', { weekday: 'short' }) + ' ' + dt.getDate(), c: byDay[dt.getFullYear() + '-' + dt.getMonth() + '-' + dt.getDate()] || 0 });
+      }
+      var inside = total - out;
+      drawRings(total, out, inside);
+      drawTrend(days);
+      var peak = drawHours(hours);
+      drawCats(cats);
+      drawStrip(days[6].c, days[5].c, inside, total, peak, hours[peak]);
+    }
+
+    /* Hook: run the app's own computation first, then draw. Any chart error is swallowed so the dashboard never breaks. */
+    if (typeof computeDashboardAnalytics === 'function') {
+      var original = computeDashboardAnalytics;
+      computeDashboardAnalytics = function (logs) {
+        var result = original.apply(this, arguments);
+        try { render(logs); } catch (e) { if (window.console) console.warn('Chart deck:', e); }
+        return result;
+      };
+    }
+  })();
   </script>
 </body>
 </html>
